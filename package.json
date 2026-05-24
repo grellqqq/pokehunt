@@ -1,0 +1,28 @@
+{
+  "name": "pokehunt",
+  "version": "1.0.0",
+  "description": "Pokemon TCG retail stock monitor with Discord alerts",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "target": "node src/monitors/target.js",
+    "bestbuy": "node src/monitors/bestbuy.js",
+    "walmart": "node src/monitors/walmart.js",
+    "pm2:start": "pm2 start ecosystem.config.cjs",
+    "pm2:stop": "pm2 stop ecosystem.config.cjs",
+    "pm2:logs": "pm2 logs pokehunt"
+  },
+  "keywords": [
+    "pokemon",
+    "tcg",
+    "stock",
+    "monitor"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "https-proxy-agent": "^8.0.0",
+    "node-fetch": "^3.3.2"
+  }
+}
